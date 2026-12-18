@@ -2,6 +2,8 @@
 <br>
 *Runbing Zheng, Minh Tang*
 <br>
+<span style="color: #0066cc;">IEEE Transactions on Information Theory (accepted pending minor revision)</span>
+<br>
 [arXiv:2206.04306][limit preprint]
 
 [limit preprint]:https://arxiv.org/abs/2206.04306
